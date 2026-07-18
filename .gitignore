@@ -1,0 +1,27 @@
+# Maven build files
+target/
+*.class
+
+# Portable Maven folder
+.maven/
+
+# SSL keystores & downloaded certs
+maven-central.cer
+maven-truststore.jks
+
+# IDE configuration files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs and temp files
+*.log
+*.tmp
+.system_generated/
+
+# OS specific files
+.DS_Store
+Thumbs.db
